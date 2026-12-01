@@ -60,6 +60,7 @@ public class Configuration extends LinkedHashMap<String, Object> {
      * configuration path for source set.
      *
      * @param sourceSet where the configuration is rooted, e.g. main, test
+     * @return the resources directory of the source set, such as {@code src/main/resources/}
      */
     public static String sourceSetPath(@NonNull String sourceSet) {
         return "src/" + sourceSet + "/resources/";
