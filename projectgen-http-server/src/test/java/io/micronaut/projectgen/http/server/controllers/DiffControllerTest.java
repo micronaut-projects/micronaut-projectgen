@@ -46,7 +46,7 @@ class DiffControllerTest {
         assertEquals("""
             --- build.gradle.kts
             +++ build.gradle.kts
-            @@ -1,0 +1,3 @@
+            @@ -0,0 +1,3 @@
             +dependencies {
             +    testImplementation("org.gebish:geb-core:7.0")
             +}

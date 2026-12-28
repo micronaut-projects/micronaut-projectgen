@@ -59,7 +59,7 @@ class DiffTest {
         expected = """
             --- src/test/java/com/example/HelloWorldTest.java
             +++ src/test/java/com/example/HelloWorldTest.java
-            @@ -1,0 +1,13 @@
+            @@ -0,0 +1,13 @@
             +package com.example;
             +
             +import org.junit.jupiter.api.Test;
