@@ -2,9 +2,6 @@ plugins {
     id 'io.micronaut.build.internal.projectgen-base'
     id 'java-library'
 }
-repositories {
-    mavenCentral()
-}
 ext {
     micronautPlatform = "${libs.versions.micronaut.platform.get()}" as String
 }
