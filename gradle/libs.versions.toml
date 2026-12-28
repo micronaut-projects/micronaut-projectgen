@@ -1,4 +1,5 @@
 [versions]
+jackson2 = "2.21.10"
 
 micronaut = "5.3.3"
 micronaut-platform = "5.2.9"
@@ -20,6 +21,8 @@ java-diff-utils = "4.18"
 commons-lang3 = "3.22.0"
 
 [libraries]
+jackson2-core = { module = "com.fasterxml.jackson.core:jackson-core", version.ref = "jackson2" }
+jackson2-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson2" }
 java-diff-utils = { module = 'io.github.java-diff-utils:java-diff-utils', version.ref = 'java-diff-utils' }
 micronaut-validation = { module = 'io.micronaut.validation:micronaut-validation-bom', version.ref = 'micronaut-validation' }
 micronaut-views = { module = 'io.micronaut.views:micronaut-views-bom', version.ref = 'micronaut-views' }
