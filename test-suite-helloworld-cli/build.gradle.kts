@@ -1,5 +1,5 @@
 plugins {
-    id("io.micronaut.application") version "5.0.2"
+    id("io.micronaut.application") version "5.1.0"
     id("com.gradleup.shadow") version "8.3.11"
 }
 version = "0.1"
