@@ -59,7 +59,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#constructor-detail" tabindex="0">Constructor Details</a>
 <ol class="toc-list">
-<li><a href="#%3Cinit%3E()" tabindex="0">SerdeFeatureResponseSerializer()</a></li>
+<li><a href="#%3Cinit%3E(io.micronaut.serde.Serializer.EncoderContext,io.micronaut.core.type.Argument)" tabindex="0">SerdeFeatureResponseSerializer(Serializer.EncoderContext, Argument)</a></li>
 </ol>
 </li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
@@ -87,7 +87,9 @@ loadScripts(document, 'script');</script>
 <hr>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="annotations">@Prototype
+@Internal
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Generated.html" title="class or interface in javax.annotation.processing" class="external-link">@Generated</a>("Micronaut")
+@GeneratedSource
 </span><span class="modifiers">public final class </span><span class="element-name type-name-label">SerdeFeatureResponseSerializer</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements io.micronaut.serde.Serializer&lt;<a href="FeatureResponse.html" title="class in io.micronaut.projectgen.core.feature">FeatureResponse</a>&gt;, io.micronaut.serde.ObjectSerializer&lt;<a href="FeatureResponse.html" title="class in io.micronaut.projectgen.core.feature">FeatureResponse</a>&gt;</span></div>
@@ -112,7 +114,8 @@ implements io.micronaut.serde.Serializer&lt;<a href="FeatureResponse.html" title
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">SerdeFeatureResponseSerializer</a>()</code></div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(io.micronaut.serde.Serializer.EncoderContext,io.micronaut.core.type.Argument)" class="member-name-link">SerdeFeatureResponseSerializer</a><wbr>(io.micronaut.serde.Serializer.EncoderContext&nbsp;context,
+ io.micronaut.core.type.Argument&lt;? extends <a href="FeatureResponse.html" title="class in io.micronaut.projectgen.core.feature">FeatureResponse</a>&gt;&nbsp;type)</code></div>
 <div class="col-last even-row-color">&nbsp;</div>
 </div>
 </section>
@@ -165,10 +168,18 @@ implements io.micronaut.serde.Serializer&lt;<a href="FeatureResponse.html" title
 <h2>Constructor Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="&lt;init&gt;()">
+<section class="detail" id="&lt;init&gt;(io.micronaut.serde.Serializer.EncoderContext,io.micronaut.core.type.Argument)">
 <h3>SerdeFeatureResponseSerializer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SerdeFeatureResponseSerializer</span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SerdeFeatureResponseSerializer</span><wbr><span class="parameters">(@Parameter
+ io.micronaut.serde.Serializer.EncoderContext&nbsp;context,
+ @Parameter
+ io.micronaut.core.type.Argument&lt;? extends <a href="FeatureResponse.html" title="class in io.micronaut.projectgen.core.feature">FeatureResponse</a>&gt;&nbsp;type)</span>
+                               throws <span class="exceptions">io.micronaut.serde.exceptions.SerdeException</span></div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code>io.micronaut.serde.exceptions.SerdeException</code></dd>
+</dl>
 </div>
 </section>
 </li>
